@@ -1,0 +1,6 @@
+,MAE,RMSE,R2,MAPE %,Bias (mean actual - predicted),Direction accuracy %
+Naive baseline,4.48,6.48,0.98,1.0,0.27,
+"Linear regression (MA20, MA50)",11.52,15.21,0.91,2.59,1.11,46.59
+"Random forest (MA20, EMA20, MA50, RSI14)",41.51,50.31,0.01,8.58,34.55,47.39
+"Extra: random forest (MA20, MA50 only)",56.78,66.7,-0.74,11.8,44.18,46.59
+Extra: random forest on returns,4.47,6.44,0.98,1.0,0.1,51.81
